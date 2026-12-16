@@ -1899,7 +1899,7 @@ status_t jit_int8_matmul_t<isa>::pd_t::init(const engine_t *engine) {
     switch (dims) {
         case 2: {
             if (is_src_any)
-                VCHECK_BG(memory_desc_init_by_tag(src_md_, format_tag::ab),
+                VCHECK_BG(memory_desc_init_by_tag(src_md_, format_tag::AB8a8b),
                         VERBOSE_UNSUPPORTED_TAG);
             if (is_dst_any)
                 VCHECK_BG(memory_desc_init_by_tag(dst_md_, format_tag::ab),
@@ -2168,9 +2168,11 @@ status_t jit_int8_matmul_t<isa>::execute(const exec_ctx_t &ctx) const {
 
     int num_threads = dnnl_get_current_num_threads();
 
-    char *src_reorder_buffer = (b.is_a_plain)
-            ? (char *)src
-            : scratchpad.template get<char>(key_brgemm_primitive_buffer_a);
+    char *src_reorder_buffer = (char *)src;
+
+    // char *src_reorder_buffer = (b.is_a_plain)
+    //         ? (char *)src
+    //         : scratchpad.template get<char>(key_brgemm_primitive_buffer_a);
     char *wei_reorder_buffer = (b.b_reo)
             ? scratchpad.template get<char>(key_gemm_blocked_b)
             : (char *)wei;
@@ -2607,7 +2609,7 @@ status_t jit_int8_matmul_t<isa>::execute(const exec_ctx_t &ctx) const {
 
     if (b.b_reo) reorder_b();
 
-    if (!b.is_a_plain) reorder_a();
+    // if (!b.is_a_plain) reorder_a();
 
     if (b.zp_type_a != jit_int8_broadcast_t::none
             || b.zp_type_b != jit_int8_broadcast_t::none)

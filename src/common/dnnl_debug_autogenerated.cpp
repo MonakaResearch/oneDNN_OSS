@@ -987,6 +987,7 @@ const char *dnnl_fmt_tag2str(dnnl_format_tag_t v) {
     if (v == dnnl_aBcdef32b) return "aBcdef32b";
     if (v == dnnl_AcdB2b16a4b) return "AcdB2b16a4b";
     if (v == dnnl_AcdB2b32a4b) return "AcdB2b32a4b";
+    if (v == dnnl_AB8a8b) return "AB8a8b";
     if (v == dnnl_format_tag_last) return "format_tag_last";
     if (v == dnnl_x) return "x";
     if (v == dnnl_nc) return "nc";

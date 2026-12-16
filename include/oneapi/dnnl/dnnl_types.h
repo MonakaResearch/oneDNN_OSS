@@ -1087,6 +1087,7 @@ typedef enum {
     dnnl_aBcdef32b,
     dnnl_AcdB2b16a4b,
     dnnl_AcdB2b32a4b,
+    dnnl_AB8a8b,
 
     /// Just a sentinel, not real memory format tag. Must be changed after new
     /// format tag is added.

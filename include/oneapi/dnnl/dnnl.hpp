@@ -2864,6 +2864,7 @@ struct memory : public handle<dnnl_memory_t> {
         gOidhw32o = dnnl_gOidhw32o,
         AcdB2b16a4b = dnnl_AcdB2b16a4b,
         AcdB2b32a4b = dnnl_AcdB2b32a4b,
+        AB8a8b = dnnl_AB8a8b,
         OhwI2i16o4i = dnnl_OhwI2i16o4i,
         OhwI2i32o4i = dnnl_OhwI2i32o4i,
     };

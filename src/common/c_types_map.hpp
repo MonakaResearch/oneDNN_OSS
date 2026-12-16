@@ -1121,6 +1121,7 @@ const format_tag_t abDC4d8c = dnnl_abDC4d8c;
 const format_tag_t AB2a4b = dnnl_AB2a4b;
 const format_tag_t AcdB2b16a4b = dnnl_AcdB2b16a4b;
 const format_tag_t AcdB2b32a4b = dnnl_AcdB2b32a4b;
+const format_tag_t AB8a8b = dnnl_AB8a8b;
 
 const format_tag_t last = dnnl_format_tag_last;
 

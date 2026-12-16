@@ -1000,6 +1000,7 @@ DECL_TRAITS(aCB8b24c, _BC, _8b24c, 2);
 DECL_TRAITS(BA8a16b, _AB, _8a16b, 2);
 DECL_TRAITS(aCB8b16c, _BC, _8b16c, 2);
 DECL_TRAITS(BA8a8b, _AB, _8a8b, 2);
+DECL_TRAITS(AB8a8b, _AB, _8a8b, 2);
 DECL_TRAITS(aCB8b8c, _BC, _8b8c, 2);
 } // namespace impl
 } // namespace dnnl

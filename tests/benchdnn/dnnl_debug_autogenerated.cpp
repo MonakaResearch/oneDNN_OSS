@@ -964,6 +964,7 @@ dnnl_format_tag_t str2fmt_tag(const char *str) {
     CASE(aBcdef32b);
     CASE(AcdB2b16a4b);
     CASE(AcdB2b32a4b);
+    CASE(AB8a8b);
     CASE(x);
     CASE(nc);
     CASE(cn);
